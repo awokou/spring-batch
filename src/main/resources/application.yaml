@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: spring-batch
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ebank_batch_db
+    username: postgres
+    password: postgres
+
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+
+  batch:
+    job:
+      enabled: false
+
+server:
+  port: 8080
+
+cron: "0 0 0 * * *"
